@@ -1,4 +1,14 @@
+a img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+a img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 5px #00c3ff);
+}
+
 ul li a{
   text-decoration: none;
   color: inherit;
+
 }
